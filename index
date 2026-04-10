@@ -1,0 +1,84 @@
+<div style="max-width: 760px; margin: 32px auto; padding: 0 16px;">
+  <div style="background: #f8f4ef; border: 1px solid #e4d8cc; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 24px rgba(60,40,20,0.06); font-family: Georgia, 'Times New Roman', serif; color: #2f2a26;">
+
+    <div style="background: #7c2d2d; color: #fff; padding: 18px 24px;">
+      <div style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.88; margin-bottom: 6px;">
+        Idekort 1
+      </div>
+      <h2 style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 600;">
+        Et tydeligere første møde
+      </h2>
+    </div>
+
+    <div style="padding: 26px 24px 28px 24px;">
+
+      <p style="margin: 0 0 22px 0; font-size: 18px; line-height: 1.6; color: #4a433d;">
+        <em>Hvordan kan Á handil blive lettere at få øje på og aflæse allerede i ankomsten til området?</em>
+      </p>
+
+      <div style="margin-bottom: 22px;">
+        <div style="display: inline-block; background: #e9ddd1; color: #7c2d2d; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; margin-bottom: 10px;">
+          Kerneidé
+        </div>
+        <p style="margin: 0; font-size: 17px; line-height: 1.7;">
+          Et enkelt og stednært greb i ankomsten gør butikken mere synlig og lettere at forstå for kunder udefra, før de når selve døren.
+        </p>
+      </div>
+
+      <div style="margin-bottom: 22px;">
+        <div style="display: inline-block; background: #e9ddd1; color: #7c2d2d; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; margin-bottom: 10px;">
+          Hvad svarer idéen på?
+        </div>
+        <ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.8;">
+          <li>Butikken kan være svær at opdage udefra</li>
+          <li>Området kan virke lidt lukket eller uklart</li>
+          <li>Kunder udefra mangler et første holdepunkt</li>
+        </ul>
+      </div>
+
+      <div style="margin-bottom: 22px;">
+        <div style="display: inline-block; background: #e9ddd1; color: #7c2d2d; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; margin-bottom: 10px;">
+          Mulige designgreb
+        </div>
+        <ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.8;">
+          <li>En lokal markør ved ankomsten</li>
+          <li>Et tydeligere tegn på butikken</li>
+          <li>En lille velkomst- eller orienteringszone</li>
+          <li>Farve, materiale eller form som signal</li>
+        </ul>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 22px;">
+        <div style="background: #fffaf5; border: 1px solid #eadfd4; border-radius: 14px; padding: 16px;">
+          <div style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #7c2d2d; margin-bottom: 8px;">
+            Styrke
+          </div>
+          <p style="margin: 0; font-size: 16px; line-height: 1.7;">
+            Idéen hjælper kunder udefra tidligt i mødet med stedet og gør ankomsten mere læsbar.
+          </p>
+        </div>
+
+        <div style="background: #fffaf5; border: 1px solid #eadfd4; border-radius: 14px; padding: 16px;">
+          <div style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #7c2d2d; margin-bottom: 8px;">
+            Det skal passes på
+          </div>
+          <p style="margin: 0; font-size: 16px; line-height: 1.7;">
+            Løsningen må ikke blive generisk eller ligne almindelig standardskiltning. Grebet skal opleves som en del af stedet.
+          </p>
+        </div>
+      </div>
+
+      <div style="background: #efe6dc; border-radius: 14px; padding: 18px 16px;">
+        <div style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #7c2d2d; margin-bottom: 8px;">
+          Spørgsmål til brugere
+        </div>
+        <ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.8;">
+          <li>Hvad ville hjælpe dig til at opdage stedet?</li>
+          <li>Hvad ville føles naturligt her?</li>
+          <li>Hvad ville blive for meget?</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
